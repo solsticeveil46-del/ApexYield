@@ -1,29 +1,32 @@
 ---
 id: 0
-name: Apex Yield Testnet Deployment
+name: Testnet deployment
 network: testnet
 stacks-node: "https://api.testnet.hiro.so"
-bitcoin-node: "https://blockstream.info/testnet/api"
-
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
 plan:
   batches:
     - id: 0
       transactions:
         - contract-publish:
             contract-name: sip-010-trait
-            expected-sender: $DEPLOYER
-            cost: 10000
+            expected-sender: STZ5Q1C2GVSMCWS9NWVDEKHNW04THC75SEGDHS74
+            cost: 9330
             path: contracts/sip-010-trait.clar
+            anchor-block-only: true
             clarity-version: 4
         - contract-publish:
             contract-name: mock-usdcx
-            expected-sender: $DEPLOYER
-            cost: 15000
+            expected-sender: STZ5Q1C2GVSMCWS9NWVDEKHNW04THC75SEGDHS74
+            cost: 14040
             path: contracts/mock-usdcx.clar
+            anchor-block-only: true
             clarity-version: 4
         - contract-publish:
             contract-name: apex-vault
-            expected-sender: $DEPLOYER
-            cost: 25000
+            expected-sender: STZ5Q1C2GVSMCWS9NWVDEKHNW04THC75SEGDHS74
+            cost: 52150
             path: contracts/apex-vault.clar
+            anchor-block-only: true
             clarity-version: 4
+      epoch: "3.3"
