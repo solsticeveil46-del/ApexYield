@@ -1,10 +1,10 @@
-# Apex Yield
+# Tideyield
 
 **The Arbitrage Engine Connecting Ethereum Capital to Bitcoin-Secured Yield.**
 
-Apex Yield is a cross-chain structured finance protocol built on Stacks. It automates the arbitrage between saturated Ethereum stablecoin markets (~4% APY) and the emerging high-yield opportunities on Bitcoin L2s (~13.5% APY).
+Tideyield is a cross-chain structured finance protocol built on Stacks. It automates the arbitrage between saturated Ethereum stablecoin markets (~4% APY) and the emerging high-yield opportunities on Bitcoin L2s (~13.5% APY).
 
-![Apex Yield Terminal](https://via.placeholder.com/1200x600?text=Apex+Yield+Dashboard)
+![Tideyield Terminal](https://via.placeholder.com/1200x600?text=Apex+Yield+Dashboard)
 
 ## ⚡ The Thesis
 
@@ -16,7 +16,7 @@ Apex Yield acts as an **Asset Manager**, routing liquidity to where it is treate
 
 ## 🏗 Architecture & The Yield Stack
 
-Apex Yield is not just a bridge; it's a **Yield Aggregator**. We compose the best DeFi protocols on Stacks into a single, optimized vault.
+Tideyield is not just a bridge; it's a **Yield Aggregator**. We compose the best DeFi protocols on Stacks into a single, optimized vault.
 
 ### 1. The Bridge (Circle CCTP)
 We utilize **Circle's Cross-Chain Transfer Protocol (CCTP)** to burn USDC on Ethereum and mint native **USDCx** on Stacks. This ensures:
@@ -25,7 +25,7 @@ We utilize **Circle's Cross-Chain Transfer Protocol (CCTP)** to burn USDC on Eth
 *   **Institutional Trust:** Relies on Circle's attestation service.
 
 ### 2. The Vault (Clarity Smart Contract)
-Once USDCx arrives on Stacks, it is deposited into the **Apex Vault**. This non-custodial smart contract issues **apUSDC** (Interest Bearing Receipt) to the user.
+Once USDCx arrives on Stacks, it is deposited into the **Tideyield Vault**. This non-custodial smart contract issues **apUSDC** (Interest Bearing Receipt) to the user.
 
 The vault deploys capital into two primary strategies:
 
@@ -33,7 +33,7 @@ The vault deploys capital into two primary strategies:
 |-------|----------|----------|------------|
 | **Base Yield** | **Zest Protocol** | Lending Market (Supply Side) | ~8.0% |
 | **Boost Yield** | **Bitflow Finance** | Real Yield DEX (Swap Fees) | ~5.5% |
-| **Total** | **Apex Vault** | **Aggregate Auto-Compound** | **~13.5%** |
+| **Total** | **Tideyield Vault** | **Aggregate Auto-Compound** | **~13.5%** |
 
 *Note: In the current Testnet Demo, yields are simulated based on mainnet projections.*
 
@@ -44,11 +44,11 @@ The vault deploys capital into two primary strategies:
 | **USDC (Sepolia)** | `0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238` |
 | **xReserve (Bridge)** | `0x008888878f94C0d87defdf0B07f46B93C1934442` |
 | **USDCx (Stacks)** | `ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.usdcx` |
-| **Apex Vault** | `STZ5Q1C2GVSMCWS9NWVDEKHNW04THC75SEGDHS74.apex-vault-real` |
+| **Tideyield Vault** | `STZ5Q1C2GVSMCWS9NWVDEKHNW04THC75SEGDHS74.apex-vault-real` |
 
 ## 💰 Revenue Model (Mainnet)
 
-Apex Yield is designed as a sustainable business, operating like a decentralized hedge fund.
+Tideyield is designed as a sustainable business, operating like a decentralized hedge fund.
 
 1.  **Performance Fee (15%):** We take a cut of the *profit generated* (yield), not the principal. This aligns our incentives with the user.
     *   *Scenario:* $10M TVL @ 13.5% APY = $1.35M Profit. Apex Revenue = **~$200k/year**.
@@ -80,7 +80,7 @@ Apex Yield is designed as a sustainable business, operating like a decentralized
 
 ```bash
 # Clone the repository
-git clone https://github.com/man-croft/ApexYield.git
+git clone https://github.com/diiabblo/Tideyield.git
 cd ApexYield
 
 # Install frontend dependencies
@@ -104,4 +104,3 @@ MIT License. Open source software.
 
 ---
 
-Built for the **Programming USDCx on Stacks Builder Challenge 2026**.
